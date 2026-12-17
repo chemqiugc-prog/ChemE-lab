@@ -1,4 +1,4 @@
-# ProAct Lab
+# ChemE-lab
 
 **Universal AI4ChemE Microkernel, Artifact Lineage Registry & Plugin-Based Data-to-Application Lab** — covering **molecular property prediction, reaction modeling, process systems, and industrial time-series** under one unified, AI-orchestrable framework.
 
@@ -22,7 +22,7 @@
 ### Repository Layout
 
 ```text
-proact-lab/
+ChemE-lab/
 ├── proact_lab_core/   # Thin Universal Microkernel, SQLite ArtifactRegistry, 5 Protocols & Anti-Leakage Guardrails
 ├── plugins/           # Cross-domain vertical plugins (Phase 1: Molecular Boiling Point & Industrial Time-Series Soft-Sensor)
 ├── cli/               # Headless CLI (`proact-lab info | plugins | run | registry | lineage | predict`)
@@ -35,8 +35,8 @@ proact-lab/
 ## Quick Start
 
 ```bash
-git clone https://github.com/chemqiugc-prog/proact-lab.git
-cd proact-lab
+git clone https://github.com/chemqiugc-prog/ChemE-lab.git
+cd ChemE-lab
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 

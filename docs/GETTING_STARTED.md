@@ -61,16 +61,16 @@
 
 ```bash
 # 1. 下载代码到本地电脑
-git clone https://github.com/chemqiugc-prog/proact-lab.git
+git clone https://github.com/chemqiugc-prog/ChemE-lab.git
 
 # 2. 进入项目文件夹
-cd proact-lab
+cd ChemE-lab
 
 # 3. 创建并激活专属 Python 虚拟环境（要求 Python 3.11+）
 python3 -m venv .venv
 source .venv/bin/activate
 
-# 4. 以可编辑模式安装 ProAct Lab 及测试工具
+# 4. 以可编辑模式安装 ChemE-lab 及测试工具
 pip install -e ".[dev]"
 
 # 5. 验证安装成功（看到 5 passed 即完全正常）
@@ -86,7 +86,7 @@ pytest -v
 以后每次重新打开终端，只需要做两步：
 
 ```bash
-cd ~/你的路径/proact-lab
+cd ~/你的路径/ChemE-lab
 source .venv/bin/activate
 ```
 
